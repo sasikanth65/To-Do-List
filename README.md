@@ -19,4 +19,4 @@ A simple and responsive **To-Do List App** built with **HTML, CSS, JavaScript, a
 2. Open `index.html` in your browser.
 
 ## 🌐 Live Demo (after uploading to GitHub Pages)
-[https://yourusername.github.io/todo-list/](https://yourusername.github.io/todo-list/)
+https://github.com/sasikanth65/To-Do-List
